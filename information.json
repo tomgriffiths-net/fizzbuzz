@@ -1,8 +1,9 @@
 {
-    "dependencies": [],
-    "id_name": "fizzbuzz",
-    "version": 1,
-    "author": "tom",
+    "id": "fizzbuzz",
     "name": "Fizz Buzz in PHP",
-    "description": ""
+    "version": "1.1.0",
+    "author": "tom",
+    "description": "",
+    "dependencies": [],
+    "operatingSystems": []
 }

@@ -1,9 +1,12 @@
 {
     "id": "fizzbuzz",
-    "name": "Fizz Buzz in PHP",
     "version": "1.1.0",
     "author": "tom",
-    "description": "",
+    "name": "Fizz Buzz in PHP",
     "dependencies": [],
-    "operatingSystems": []
+    "minCliVersion": "2.2.0",
+    "minPhpVersion": "8.3.0",
+    "operatingSystems": [],
+    "architectures": [],
+    "description": ""
 }
